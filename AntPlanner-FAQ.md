@@ -1,5 +1,5 @@
 ## What is this site and how did I get here?
-If you came here via the AntPlanner website, you may be confused why you're staring totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ!
+If you came here via the AntPlanner website, you may be confused why you're staring at a totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ!
 
 ## What is AntPlanner?
 A visual way for you to experiment with course schedules. AntPlanner is maintained by me, a UCI alum.
