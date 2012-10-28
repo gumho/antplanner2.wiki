@@ -1,0 +1,45 @@
+## What is this site and how did I get here?
+If you came here via the AntPlanner website, you may be confused why you're staring totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ!
+
+## What is AntPlanner?
+A visual way for you to experiment with course schedules. AntPlanner is maintained by me, a UCI alum.
+
+Features include:
+
+- Rich calendar interface for easy course addition & removal
+- Overlappable calendar time slots
+- Saving and loading of course schedules
+- Always up-to-date course listings
+
+## How Do I use AntPlanner?
+
+1. Search for a desired course by using the form and clicking 'Search'
+2. Add a course by clicking a course in the course listing table
+3. To remove a course, click on the course event in the calendar
+4. To clear the calendar, click the 'Clear Calendar' link above the calendar
+
+## Is AntPlanner reliable?
+AntPlanner has numerous tests that ensure stability and correctness, however, it is still possible for bugs to appear due to the nature of software. Though this is unlikely, be advised that I am not responsible for anything that happens as a result of using AntPlanner. 
+
+## Will AntPlanner work with my browser?
+The answer to this is coming soon...
+
+## How can I contribute to AntPlanner?
+
+### Contribute source code
+Whether it's adding a new feature, fixing a bug, adding tests, or augmenting any other aspect of AntPlanner code, I and many other UCI students will be grateful. All AntPlanner code is open source and is hosted right here on GitHub. Check out [this](https://github.com/gumho/antplanner2) page for instructions for working with the code.
+
+### Spread the love
+Tell your friends how awesome AntPlanner is! It's always great to see more people benefiting from AntPlanner.
+
+### Throw some change at me
+In the form of a [gittip](https://www.gittip.com/gumho/) :P
+
+## You should add <awesome feature>
+Sure! If I have the time and the feature is indeed awesome, I'll totally implement it. Just add your suggestion [here](https://github.com/gumho/antplanner2/issues).
+
+## There is a problem with AntPlanner...
+Quick! Create an issue [here](https://github.com/gumho/antplanner2/issues)!
+
+## Is AntPlanner affiliated with UCI
+No.
