@@ -14,4 +14,4 @@ Bug fixes:
 - time calculation errors corrected
 - WebSOC search form options work correctly now
 
-More to come soon!
+Enjoy!
