@@ -32,7 +32,7 @@ Whether it's adding a new feature, fixing a bug, adding tests, or augmenting any
 Tell your friends how awesome AntPlanner is! It's always great to see more people benefiting from AntPlanner.
 
 ### Throw some change at me
-In the form of a [gittip](https://www.gittip.com/gumho/) :P
+In the form of a [git tip](https://www.gittip.com/gumho/) :P
 
 ## You should add \<Insert Awesome Feature\>
 Sure! If the feature is indeed awesome and feasible, I'll totally consider it. Just add your suggestion [here](https://github.com/gumho/antplanner2/issues). 
