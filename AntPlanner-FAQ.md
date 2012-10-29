@@ -1,3 +1,6 @@
+Welcome to the AntPlanner FAQ! In case you were looking for the News page, click [here](https://github.com/gumho/antplanner2/wiki/News) to jump there.
+
+
 ## What is this site and how did I get here?
 If you came here via the AntPlanner website, you may be confused why you're staring at a totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ! You can click [here](http://antplanner.appspot.com) to return.
 
