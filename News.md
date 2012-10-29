@@ -6,6 +6,7 @@ What's New:
 - printable view
 - calendar time extended 6AM - 11PM
 - offline schedule access
+- full screen calendar mode
 - maximized screen real estate
 - un-uglified WebSOC styles
 
