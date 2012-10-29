@@ -16,7 +16,6 @@ Features include:
 1. Search for a desired course by using the form and clicking 'Search'
 2. Add a course by clicking a course in the course listing table
 3. To remove a course, click on the course event in the calendar
-4. To clear the calendar, click the 'Clear Calendar' link above the calendar
 
 ## Is AntPlanner reliable?
 AntPlanner has numerous tests that ensure stability and correctness, however, it is still possible for bugs to appear due to the nature of software. Though this is unlikely, be advised that I am not responsible for anything that happens as a result of using AntPlanner. 
