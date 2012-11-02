@@ -37,7 +37,7 @@ Tell your friends how awesome AntPlanner is! It's always great to see more peopl
 ### Throw some change at me
 In the form of a [git tip](https://www.gittip.com/gumho/) :P
 
-## You should add \<Insert Awesome Feature\>
+## You should add feature X
 Sure! If the feature is indeed awesome and feasible, I'll totally consider it. Just add your suggestion [here](https://github.com/gumho/antplanner2/issues). 
 
 ## There is a problem with AntPlanner...
