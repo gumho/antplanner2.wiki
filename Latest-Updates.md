@@ -1,0 +1,23 @@
+## November 20, 2012
+Great News! AntPlanner has been seeing record traffic levels in the past few days. So many visitors that, alas, my account went over the free quota today. It's kind of a bummer that Google only gives out 1 GB of outgoing bandwidth per day, because it's so easy go over the limits even with a small web application like AntPlanner. At the moment I'm working on some fixes that may help to further reduce AntPlanner resource usage so we don't hit these limits in the future. 
+
+If you'd like to help out, feel free to check out the source code here on GitHub. 
+
+## November 8, 2012
+After a re-write, AntPlanner 2 is here! This new release contains some new features and numerous fixes. Also, for any interested developers, the code has been massively cleaned up and tests have been added.
+
+What's New:
+
+- printable view
+- calendar time extended 6AM - 11PM
+- offline schedule access
+- full screen calendar mode
+- maximized screen real estate
+- un-uglified WebSOC styles
+
+Bug fixes:
+
+- time calculation errors corrected
+- WebSOC search form options work correctly now
+
+Enjoy!
