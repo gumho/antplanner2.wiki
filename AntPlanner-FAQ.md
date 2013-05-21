@@ -1,4 +1,4 @@
-Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/News) to jump there (Nov 20, 2012).
+Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/News) to jump there (May 20, 2013).
 
 ## What is this site and how did I get here?
 If you came here via the AntPlanner website, you may be confused why you're staring at a totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ! You can click [here](http://antplanner.appspot.com) to return.
