@@ -1,3 +1,6 @@
+## May 20, 2013
+Been a while since the last update. I'm excited to announce that later tonight, I'll be pushing an update contributed by Brian Payne that integrates the new [EaterEvals](https://eaterevals.eee.uci.edu) into the search listings page. You'll notice that in the **Instructor** column, professor names will be clickable. Follow through with the click and you'll be taken to the EaterEvals instructor page if the professor is listed on there. Awesomes :)
+
 ## November 20, 2012
 Great News! AntPlanner has been seeing record traffic levels in the past few days. So many visitors that, alas, my account went over the free quota today. It's kind of a bummer that Google only gives out 1 GB of outgoing bandwidth per day, because it's so easy go over the limits even with a small web application like AntPlanner. At the moment I'm working on some fixes that may help to further reduce AntPlanner resource usage so we don't hit these limits in the future. 
 
