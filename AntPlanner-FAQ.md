@@ -30,6 +30,8 @@ The answer to this is coming soon...
 ### Contribute source code
 Whether it's adding a new feature, fixing a bug, adding tests, or augmenting any other aspect of AntPlanner code, I and many other UCI students will be grateful. All AntPlanner code is open source and is hosted right here on GitHub. Check out [this](https://github.com/gumho/antplanner2) page for instructions for working with the code.
 
+For a list of people who have contributed to AntPlanner, see [here](AUTHORS)
+
 ### Spread the love
 Tell your friends how awesome AntPlanner is! It's always great to see more people benefiting from AntPlanner.
 
