@@ -1,3 +1,6 @@
+## Sep 18, 2013
+Thanks to Michael Vu, building locations are now displayed in the calendar events. Awesome to see people jumping in! 
+
 ## May 20, 2013
 Been a while since the last update. I'm excited to announce that later tonight, I'll be pushing an update contributed by Brian Payne that integrates the new [EaterEvals](https://eaterevals.eee.uci.edu) into the search listings page. You'll notice that in the **Instructor** column, professor names will be clickable. Follow through with the click and you'll be taken to the EaterEvals instructor page if the professor is listed on there. Awesomes :cow:.
 
