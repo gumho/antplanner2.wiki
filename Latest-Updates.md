@@ -1,3 +1,6 @@
+## Mar 19, 2015
+It's been 2 years since the last update. There's a LOT of things I want to fix. Hiatus is over, I'll be starting work on improving AntPlanner soon.
+
 ## Sep 18, 2013
 Thanks to Michael Vu, building locations are now displayed in the calendar events. Awesome to see people jumping in! 
 
