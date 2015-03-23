@@ -1,1 +1,1 @@
-Welcome to the antplanner2 wiki! 
+Welcome to the antplanner2 wiki! Click on a page to get started.
