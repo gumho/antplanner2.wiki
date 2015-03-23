@@ -1,3 +1,11 @@
+## Mar 22, 2015
+New update is here! Finally got a block of time to work on AntPlanner. Check it out:
+
+* Freshened up the UI so it doesn't look as horrible now
+* No more ugly icons, replaced them with buttons that should be more usable and self-explanatory
+* Calendar resize works the way it should now and is more user-friendly
+* Some code clean-up to make things less confusing for potential contributors (*hint hint*)
+
 ## Mar 19, 2015
 It's been 2 years since the last update. There's a LOT of things I want to fix. Hiatus is over, I'll be starting work on improving AntPlanner soon.
 
