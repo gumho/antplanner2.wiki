@@ -1,4 +1,4 @@
-Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/News) to jump there (May 20, 2013).
+Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/News).
 
 ## What is this site and how did I get here?
 If you came here via the AntPlanner website, you may be confused why you're staring at a totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ! You can click [here](http://antplanner.appspot.com) to return.
@@ -15,15 +15,15 @@ Features include:
 
 ## How Do I use AntPlanner?
 
-1. Search for a desired course by using the form and clicking 'Search'
+1. Search for a desired course by using the form and clicking 'Submit Search'
 2. Add a course by clicking a course in the course listing table
 3. To remove a course, click on the course event in the calendar
 
 ## Is AntPlanner reliable?
-AntPlanner has numerous tests that ensure stability and correctness, however, it is still possible for bugs to appear due to the nature of software. Though this is unlikely, be advised that I am not responsible for anything that happens as a result of using AntPlanner. 
+AntPlanner has tests that ensure stability and correctness, however, it is still possible for bugs to appear due to the nature of software. Though this is unlikely, be advised that I am not responsible for anything that happens as a result of using AntPlanner. 
 
 ## Will AntPlanner work with my browser?
-The answer to this is coming soon...
+AntPlanner is mostly tested on Chrome but it should work in most modern browsers. If not, create a bug report [here](https://github.com/gumho/antplanner2/issues).
 
 ## How can I contribute to AntPlanner?
 
@@ -33,7 +33,7 @@ Whether it's adding a new feature, fixing a bug, adding tests, or augmenting any
 For a list of people who have contributed to AntPlanner, see [here](https://github.com/gumho/antplanner2/blob/master/AUTHORS).
 
 ### Spread the love
-Tell your friends how awesome AntPlanner is! It's always great to see more people benefiting from AntPlanner.
+Tell your friends how awesome AntPlanner is! It's always great to hear about people benefiting from AntPlanner.
 
 ## You should add feature X
 Sure! If the feature is indeed awesome and feasible, I'll totally consider it. Just add your suggestion [here](https://github.com/gumho/antplanner2/issues). 
