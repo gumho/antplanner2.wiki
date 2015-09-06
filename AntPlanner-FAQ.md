@@ -1,4 +1,4 @@
-Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/Latest-Updates). Also, before using, please make sure to read the [AntPlanner Caveats](##Caveats).
+Welcome to the AntPlanner FAQ! In case you were looking for the latest updates, click [here](https://github.com/gumho/antplanner2/wiki/Latest-Updates).
 
 ## What is this site and how did I get here?
 If you came here via the AntPlanner website, you may be confused why you're staring at a totally different website now. The reason is because I was too lazy to build out a separate page for the AntPlanner FAQ! You can click [here](http://antplanner.appspot.com) to return.
@@ -11,7 +11,7 @@ Features include:
 - Rich calendar interface for easy course addition & removal
 - Overlappable calendar time slots
 - Saving and loading of course schedules
-- Always up-to-date course listings
+- Always up-to-date course search listings
 
 ## How Do I use AntPlanner?
 
@@ -25,7 +25,10 @@ AntPlanner has tests that ensure stability and correctness, however, it is still
 ## Will AntPlanner work with my browser?
 AntPlanner is mostly tested on Chrome but it should work in most modern browsers. If not, create a bug report [here](https://github.com/gumho/antplanner2/issues).
 
-## Caveats
+## Known Issues
+Aside from the [bug list](https://github.com/gumho/antplanner2/issues), please be aware of the following known issues:
+
+* Courses are "final" once they appear on the calendar. So if that course changes later (e.g. time or location of class), these changes are not reflected in the calendar as AntPlanner does not track course changes.
 
 ## How can I contribute to AntPlanner?
 
