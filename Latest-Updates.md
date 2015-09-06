@@ -1,5 +1,5 @@
 ## Sep 5, 2015
-Looks like the WebSoc team changed a few of the links on their website and this required changes in AntPlanner as well. Big Thanks to SyntaxVoid and wildandfree for notifying me about this breakage!
+Looks like the WebSoc team changed a few of the links on their website and this required changes in AntPlanner as well. This is now fixed. Big Thanks to SyntaxVoid and wildandfree for notifying me about this breakage! Also, thanks to Waitaya (wytesk133) for a patch that addresses a security-related issue which is included in this update!
 
 ## Mar 22, 2015
 New update is here! Finally got a block of time to work on AntPlanner. Check it out:
