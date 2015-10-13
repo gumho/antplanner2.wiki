@@ -1,3 +1,6 @@
+## Oct 12, 2015
+Deployed an update to AntPlanner containing a really useful fix by Van Nguyen (vnguyen94) a few minutes ago - you'll notice that the UI buttons on the top will no longer get hidden when the window is scrunched or when viewing on mobile. Thanks Van!
+
 ## Sep 5, 2015
 Looks like the WebSoc team changed a few of the links on their website and this required changes in AntPlanner as well. This is now fixed. Big Thanks to SyntaxVoid and wildandfree for notifying me about this breakage! 
 
