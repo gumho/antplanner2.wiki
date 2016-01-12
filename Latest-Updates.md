@@ -3,7 +3,7 @@ Happy New Years all :tada:!!  The first two updates of the year are from Waitaya
 
 ~~P.S. There seems to be a bug with the search UI not showing up unless the window is resized to less than 1147 pixels at least on my computer...I'm aware and trying to get to the bottom of this.~~
 
-**EDIT: Fixed it :smile: !**
+**EDIT: Fixed it !** :smile:
 
 ## Oct 12, 2015
 Deployed an update to AntPlanner containing a really useful fix by Van Nguyen (vnguyen94) a few minutes ago - you'll notice that the UI buttons on the top will no longer get hidden when the window is scrunched or when viewing on mobile. Thanks Van!
