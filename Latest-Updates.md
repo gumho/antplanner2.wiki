@@ -1,3 +1,8 @@
+## Jan 12, 2016
+Happy New Years all! :tada:  The first two updates of the year are from Waitaya (wytesk133). The first fixes a longstanding bug which caused the search UI to render underneath the calendar on iOS devices. The second fix makes it so that all AntPlanner pages load through secure HTTPS, which is a good security practice and prevents information snooping. A big Thanks for Waitaya for these fixes!
+
+P.S. There seems to be a bug with the search UI not showing up unless the window is resized to less than 1147 pixels at least on my computer...I'm aware and trying to get to the bottom of this.
+
 ## Oct 12, 2015
 Deployed an update to AntPlanner containing a really useful fix by Van Nguyen (vnguyen94) a few minutes ago - you'll notice that the UI buttons on the top will no longer get hidden when the window is scrunched or when viewing on mobile. Thanks Van!
 
