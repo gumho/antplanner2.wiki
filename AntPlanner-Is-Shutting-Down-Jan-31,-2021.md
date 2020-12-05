@@ -20,7 +20,7 @@ I'd like to thank everyone who supported and enjoyed using AntPlanner. Also, a s
 - Waitaya Krongapiradee
 - Van Nguyen
 
-If you would like to get in touch, you can send me a message over to my 🅶🅼🅰🅸🅻 account, `antplanner2`.
+If you would like to get in touch, send me a message to 🅶🅼🅰🅸🅻 account: `antplanner2`.
 
 All the Best!
 
