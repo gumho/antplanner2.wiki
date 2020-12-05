@@ -14,15 +14,11 @@ If you are looking for a new UCI web planner, I would recommend [ZotCourse](http
 
 I'd like to thank everyone who supported and enjoyed using AntPlanner. And special thanks to all the AntPlanner contributors over the years (let me know if I missed anybody):
 
-Steven (styfle)
-
-Brian Payne 
-
-Michael Vu
-
-Waitaya Krongapiradee
-
-Van Nguyen
+- Steven (styfle)
+- Brian Payne 
+- Michael Vu
+- Waitaya Krongapiradee
+- Van Nguyen
 
 All the Best!
 
