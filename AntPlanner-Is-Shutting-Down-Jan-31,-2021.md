@@ -12,7 +12,7 @@ At the time of this writing (Dec 5, 2020), there are about 2 months until I repl
 
 If you are looking for a new UCI web planner, I would recommend [ZotCourse](https://zotcourse.appspot.com/) by Tristan Jogminas. ZotCourse is a fork of the AntPlanner and continues as a GPLv3 open-source project. If you are looking to create your own fork of AntPlanner or are looking for inspiration, I will continue to make the code available on GitHub here: https://github.com/gumho/antplanner2.
 
-I'd like to thank everyone who supported and enjoyed using AntPlanner. And special thanks to all the AntPlanner contributors over the years (let me know if I missed anybody):
+I'd like to thank everyone who supported and enjoyed using AntPlanner. Also, a special thanks to all the AntPlanner contributors over the years (let me know if I missed anybody):
 
 - Steven (styfle)
 - Brian Payne 
