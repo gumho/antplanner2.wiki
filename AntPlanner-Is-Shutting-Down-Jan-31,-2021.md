@@ -10,7 +10,7 @@ Where do we go from here?
 
 At the time of this writing (Dec 5, 2020), there are about 2 months until I replace the AntPlanner application with a static informational page. If you have any schedules you need to retrieve, make sure to grab them before then. Since I don't ask for any emails or personal information on AntPlanner, I won't be able to notify users of the impending shutdown.
 
-If you are looking for a new UCI web planner, I would recommend [ZotCourse](https://zotcourse.appspot.com/) by Tristan Jogminas. ZotCourse is a fork of the AntPlanner and continues as a GPLv3 open-source project. If you are looking to create your own fork of AntPlanner or are looking for inspiration, I will continue to make the code available on GitHub here: https://github.com/gumho/antplanner2.
+If you are looking for a new UCI web planner, I would recommend [ZotCourse](https://zotcourse.appspot.com/) by Tristan Jogminas. ZotCourse is a supercharged fork of the AntPlanner and continues as a GPLv3 open-source project. If you are looking to create your own fork of AntPlanner or are looking for inspiration, I will continue to make the code available on GitHub here: https://github.com/gumho/antplanner2.
 
 I'd like to thank everyone who supported and enjoyed using AntPlanner. Also, a special thanks to all the AntPlanner contributors over the years (let me know if I missed anybody):
 
